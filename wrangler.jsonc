@@ -1,0 +1,10 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "anthony-portfolio",
+	"compatibility_date": "2026-12-01",
+	// Static site: Astro builds to dist/, served directly as Workers static assets (no Worker script).
+	"assets": {
+		"directory": "./dist"
+	},
+	"routes": [{ "pattern": "alr.io", "custom_domain": true }]
+}
