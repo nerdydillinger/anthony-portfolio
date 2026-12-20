@@ -5,8 +5,10 @@
  */
 
 :root {
-	--accent: #2337ff;
-	--accent-dark: #000d8a;
+	/* Personal accent (terracotta). AA contrast: 5.65:1 on white, 5.13:1 on the page
+	   gradient, 5.65:1 for white text on it; --accent-dark is 8.41:1 on white. */
+	--accent: #b5401c;
+	--accent-dark: #8a2f12;
 	--black: 15, 18, 25;
 	--gray: 96, 115, 159;
 	--gray-light: 229, 233, 240;
