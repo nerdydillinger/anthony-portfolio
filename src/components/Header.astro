@@ -57,10 +57,39 @@ import HeaderLink from './HeaderLink.astro';
 	}
 	.social-links {
 		display: flex;
+		align-items: center;
 	}
-	@media (max-width: 720px) {
+	/* Icon links keep a 44x44px tap area at every width. */
+	.social-links a {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		box-sizing: border-box;
+		min-width: 44px;
+		min-height: 44px;
+		padding: 0.5em;
+	}
+	/* Phones: name + icons on the first row, page links on the second. */
+	@media (max-width: 520px) {
+		nav {
+			flex-wrap: wrap;
+		}
+		h2 {
+			flex: 1 1 auto;
+		}
+		h2 a {
+			display: inline-block;
+			padding: 0.5em;
+		}
 		.social-links {
-			display: none;
+			order: 2;
+		}
+		.internal-links {
+			order: 3;
+			flex-basis: 100%;
+		}
+		.internal-links a {
+			padding: 0.5em;
 		}
 	}
 </style>
