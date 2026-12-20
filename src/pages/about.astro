@@ -16,6 +16,11 @@ const hasBio = bio.length > 0;
 	<head>
 		<BaseHead title="About — Anthony Rivera" description={SITE_DESCRIPTION} />
 		{!hasBio && <meta name="robots" content="noindex" />}
+		<style>
+			main {
+				padding-top: 2rem;
+			}
+		</style>
 	</head>
 	<body>
 		<Header />
@@ -27,8 +32,7 @@ const hasBio = bio.length > 0;
 						bio.map((paragraph) => <p>{paragraph}</p>)
 					) : (
 						<p>
-							More about me is coming soon. In the meantime, have a look at the
-							<a href="/blog">blog</a>.
+							More about me is coming soon. In the meantime, have a look at the <a href="/blog">blog</a>.
 						</p>
 					)
 				}
