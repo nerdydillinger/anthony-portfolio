@@ -98,7 +98,12 @@ import { PROFILE } from '../profile';
 		min-height: 44px;
 		padding: 0.5em;
 	}
-	/* Phones: name + icons on the first row, page links on the second. */
+	/*
+	 * Phones: name + icons on the first row, page links on the second.
+	 * One row doesn't fit at 390px: name, three links and two 44px icons need
+	 * ~358px with zero gaps, which is the entire header width.
+	 * Each row is exactly one 44px tap target tall.
+	 */
 	@media (max-width: 520px) {
 		nav {
 			flex-wrap: wrap;
@@ -106,19 +111,27 @@ import { PROFILE } from '../profile';
 		h2 {
 			flex: 1 1 auto;
 		}
-		h2 a {
-			display: inline-block;
-			padding: 0.5em;
+		h2 a,
+		.internal-links a {
+			display: inline-flex;
+			align-items: center;
+			box-sizing: border-box;
+			min-height: 44px;
+			padding: 0 0.5em;
+		}
+		.internal-links a {
+			justify-content: center;
+			min-width: 44px;
 		}
 		.social-links {
 			order: 2;
 		}
+		.social-links a {
+			padding: 0;
+		}
 		.internal-links {
 			order: 3;
 			flex-basis: 100%;
-		}
-		.internal-links a {
-			padding: 0.5em;
 		}
 	}
 </style>
