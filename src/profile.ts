@@ -6,13 +6,13 @@
  */
 export const PROFILE = {
 	// TODO(Anthony): one-line proof under your name on the home page — role + scope.
-	proof: '',
+	proof: 'Director of Engineering; Leading teams behind content, commerce and apps.',
 
 	// TODO(Anthony): 2–3 short leadership highlights for the home page (one sentence each).
-	highlights: [] as string[],
+	highlights: ['Led engineering through two acquisitions.', 'Brought AI agents into how the team ships.'] as string[],
 
 	// TODO(Anthony): full LinkedIn profile URL (header icon; also the "Get in touch" fallback).
-	linkedinUrl: '',
+	linkedinUrl: 'https://www.linkedin.com/in/anthonylrivera',
 
 	// TODO(Anthony): résumé URL, e.g. a PDF added under public/ ('/resume.pdf') or an external link.
 	resumeUrl: '',
