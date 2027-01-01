@@ -40,23 +40,35 @@ const contactHref = PROFILE.contactUrl || PROFILE.linkedinUrl;
 				line-height: 1.4;
 				color: rgb(var(--gray-dark));
 			}
+			/*
+			 * Fact row. Every fact carries a leading, non-breaking "·" 1.5em wide, and
+			 * the list is pulled 1.5em left inside an overflow-hidden wrapper. The fact
+			 * that starts each line (first, or wrapped) has its dot clipped, so a
+			 * separator never ends or starts a line at any width.
+			 */
+			.facts-wrap {
+				overflow: hidden;
+				margin: 0 0 1.25rem;
+			}
 			.facts {
 				display: flex;
 				flex-wrap: wrap;
-				margin: 0 0 1.25rem;
+				margin: 0 0 0 -1.5em;
 				padding: 0;
 				list-style: none;
 				font-size: 0.95rem;
 				/* A step darker than --gray: this row sits on the top of the body gradient, where --gray is 4.44:1. */
 				color: #54658c;
 			}
-			/* Each fact stays whole; a wrapped line ends on a separator, never starts with one. */
 			.facts li {
 				white-space: nowrap;
 			}
-			.facts li:not(:last-child)::after {
+			.facts li::before {
 				content: '·';
-				margin: 0 0.5em;
+				content: '·' / ''; /* decorative: not read by screen readers */
+				display: inline-block;
+				width: 1.5em;
+				text-align: center;
 			}
 			.cta {
 				display: inline-block;
@@ -161,11 +173,13 @@ const contactHref = PROFILE.contactUrl || PROFILE.linkedinUrl;
 				{PROFILE.proof && <p class="proof">{PROFILE.proof}</p>}
 				{
 					facts.length > 0 && (
-						<ul class="facts">
-							{facts.map((fact) => (
-								<li>{fact}</li>
-							))}
-						</ul>
+						<div class="facts-wrap">
+							<ul class="facts">
+								{facts.map((fact) => (
+									<li>{fact}</li>
+								))}
+							</ul>
+						</div>
 					)
 				}
 				{contactHref && <a class="cta" href={contactHref}>Get in touch</a>}
