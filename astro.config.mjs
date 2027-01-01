@@ -3,11 +3,16 @@
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
+import { PROFILE } from './src/profile.ts';
 
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://alr.io',
-	integrations: [mdx(), sitemap()],
+	integrations: [
+		mdx(),
+		// Keep /about out of the sitemap until the bio in src/profile.ts is filled in.
+		sitemap({ filter: (page) => PROFILE.aboutBio.length > 0 || !page.endsWith('/about/') }),
+	],
 	fonts: [
 		{
 			provider: fontProviders.local(),

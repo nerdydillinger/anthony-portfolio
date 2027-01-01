@@ -1,6 +1,7 @@
 ---
 import { SITE_TITLE } from '../consts';
 import HeaderLink from './HeaderLink.astro';
+import { PROFILE } from '../profile';
 ---
 
 <header>
@@ -11,7 +12,7 @@ import HeaderLink from './HeaderLink.astro';
 		<div class="internal-links">
 			<HeaderLink href="/">Home</HeaderLink>
 			<HeaderLink href="/blog">Blog</HeaderLink>
-			<HeaderLink href="/about">About</HeaderLink>
+			{PROFILE.aboutBio.length > 0 && <HeaderLink href="/about">About</HeaderLink>}
 		</div>
 		<div class="social-links">
 			<a href="https://github.com/nerdydillinger" target="_blank" rel="noopener" aria-label="GitHub">
