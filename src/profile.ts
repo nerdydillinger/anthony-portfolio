@@ -23,6 +23,11 @@ export const PROFILE = {
 
 	// TODO(Anthony): About page bio, one string per paragraph.
 	// The About link appears in the header once this has at least one paragraph.
-	aboutBio: [] as string[],
+	aboutBio: [
+		"I'm Anthony Rivera, Director of Engineering at Complex NTWRK in New York. For 14+ years I've built the platforms behind digital media brands, staying with the same core teams through Complex Networks, BuzzFeed and NTWRK, and through the acquisitions that tied them together.",
+		"I lead 10 engineers across web, commerce, video and apps. My work sits where product, infrastructure and people meet: modernizing systems without stopping the business, giving teams metrics they actually trust, and lately working out how AI agents fit into everyday engineering without wearing down the team's sense of safety and ownership.",
+		"I'm happiest building on the edge. Cloudflare Workers, Durable Objects and D1 are my default toolkit, and I still ship side projects to keep my hands-on skills sharp. My background in analytics instrumentation means I care about measuring what we build, not just building it.",
+		"Outside work, I play guitar and tinker with recording at home in New York.",
+	] as string[],
 };
 
