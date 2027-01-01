@@ -6,7 +6,7 @@
  */
 export const PROFILE = {
 	// TODO(Anthony): one-line proof under your name on the home page — role + scope.
-	proof: 'Director of Engineering; Leading teams behind content, commerce and apps.',
+	proof: 'Director of Engineering: leading teams behind content, commerce and apps.',
 
 	// TODO(Anthony): 2–3 short leadership highlights for the home page (one sentence each).
 	highlights: ['Led engineering through two acquisitions.', 'Brought AI agents into how the team ships.'] as string[],
