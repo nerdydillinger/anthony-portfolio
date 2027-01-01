@@ -11,6 +11,9 @@ export const PROFILE = {
 	// TODO(Anthony): 2–3 short leadership highlights for the home page (one sentence each).
 	highlights: ['Led engineering through two acquisitions.', 'Brought AI agents into how the team ships.'] as string[],
 
+	// Short facts shown in one muted row under the proof line (dot-separated). Empty hides the row.
+	facts: ['14+ years', '10 engineers', 'Complex, BuzzFeed, NTWRK'] as string[],
+
 	// TODO(Anthony): full LinkedIn profile URL (header icon; also the "Get in touch" fallback).
 	linkedinUrl: 'https://www.linkedin.com/in/anthonylrivera',
 
