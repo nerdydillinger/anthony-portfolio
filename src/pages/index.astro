@@ -47,7 +47,8 @@ const contactHref = PROFILE.contactUrl || PROFILE.linkedinUrl;
 				padding: 0;
 				list-style: none;
 				font-size: 0.95rem;
-				color: rgb(var(--gray));
+				/* A step darker than --gray: this row sits on the top of the body gradient, where --gray is 4.44:1. */
+				color: #54658c;
 			}
 			/* Each fact stays whole; a wrapped line ends on a separator, never starts with one. */
 			.facts li {
